@@ -16,7 +16,6 @@ Cabeleila is a lightweight appointment and customer management system built excl
 - [Scheduling (Automated Tasks)](#scheduling-automated-tasks)
 - [Contributing](#contributing)
 - [About](#about)
-- [License](#license)
 
 ## Target Audience & Objective
 
@@ -195,9 +194,4 @@ If you'd like changes or additions, open an issue or submit a PR. Keep changes f
 About
 -----
 
-*Note: This project was originally developed as a technical challenge for the DSIN recruitment process, and has since been open-sourced.*
-
-License
--------
-
-The Cabeleila App is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+*Note: This project was originally developed as a technical challenge for the DSIN recruitment process, and has since been made public.*

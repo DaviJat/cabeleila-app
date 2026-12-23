@@ -2,7 +2,7 @@
     "$schema": "https://www.schemastore.org/package.json",
     "name": "cabeleila-app",
     "type": "module",
-    "license": "MIT",
+    "license": "UNLICENSED",
     "scripts": {
         "build": "vite build",
         "dev": "vite"
